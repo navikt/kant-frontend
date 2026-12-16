@@ -139,7 +139,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: E2E
-        uses: navikt/kant-e2e-tests/.github/actions/run@main
+        uses: navikt/kant-e2e-tests/.github/actions/run@0000000000000000000000000000000000000000 # Placeholder: pin to real SHA when repo exists
         with:
           status_api_key: ${{ secrets.STATUS_API_KEY }}
           e2e_tag: ${{ inputs.e2e_tag }}
